@@ -12,7 +12,7 @@ Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gent
 - **Plataforma de Capital Humano.** Desarrollo en equipo con Django REST Framework, PostgreSQL, Redis, Celery y Flutter Web: reclutamiento, expedientes digitales y autorizaciones.
 - **Integraciones.** Sincronización con relojes checadores por API REST, con cola de envíos, verificación y registro de cada cambio.
 - **Conciliación de datos.** Cruce de archivos de Excel que encuentra las diferencias y deja que una persona decida.
-- **IA aplicada.** Prototipo con FastAPI y Gemini que interpreta solicitudes en lenguaje natural con salida estructurada. El modelo entiende el mensaje; las reglas y los saldos los decide el código.
+- **IA aplicada.** [Prototipo](https://github.com/Pavloh-sudo/fastapi-gemini-capital-humano-demo) con FastAPI y Gemini que interpreta solicitudes en lenguaje natural con salida estructurada. El modelo entiende el mensaje; las reglas y los saldos los decide el código.
 
 ## Cómo publico
 
@@ -31,12 +31,12 @@ Con GitHub Actions, GitLab CI y Docker, en servidores Linux y Windows Server.
 
 ## Herramientas
 
-| | |
-|---|---|
-| **Backend** | Python, Django, FastAPI, Celery, PHP, Laravel |
-| **Frontend y móvil** | Flutter, Dart, Swift, JavaScript |
-| **Datos** | PostgreSQL, Redis, MySQL |
-| **Infraestructura** | Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/herramientas-dark-movil.svg">
+  <source media="(max-width: 600px)" srcset="assets/herramientas-light-movil.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/herramientas-dark.svg">
+  <img src="assets/herramientas-light.svg" width="100%" alt="Python, Django, FastAPI, Celery, Laravel, PHP, Flutter, Dart, Swift, JavaScript, PostgreSQL, Redis, MySQL, Gemini, Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS.">
+</picture>
 
 AWS Certified Cloud Practitioner.
 
