@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portada-dark-movil.svg">
   <source media="(max-width: 600px)" srcset="assets/portada-light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portada-dark.svg">
-  <img src="assets/portada-light.svg" width="100%" alt="Juan Pablo González, ingeniero de software full stack. Sistemas industriales y empresariales, agentes de IA, web y móvil, integraciones, servidores y robótica.">
+  <img src="assets/portada-light.svg" width="100%" alt="Juan Pablo González, ingeniero de software full stack. Sistemas industriales y empresariales, agentes de IA, web y móvil, UI/UX, integraciones, servidores y robótica.">
 </picture>
 
 Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gente usa todos los días. Trabajo en León, Guanajuato, y estudio la Maestría en Tecnologías Web y Móvil.
@@ -28,6 +28,33 @@ Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gent
 | 2024 a 2025 | **Desarrollador web y móvil**, Quimaira |
 
 Ingeniero en Software y Sistemas Computacionales. AWS Certified Cloud Practitioner.
+
+## Frontend y UI/UX
+
+Diseño antes de programar: investigo a quién le sirve, armo el design system y el prototipo en Figma, lo pruebo con personas y corrijo. Estos son componentes reales de Falta Uno:
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/design-system-movil.webp">
+  <img src="assets/design-system.webp" width="100%" alt="Design system de Falta Uno en Figma: íconos, dorsales, botones con sus estados, colores con contraste, pizarra de posiciones y marcadores.">
+</picture>
+
+- **Design system.** Atomic Design en Figma, con 85 variables de color, espacio y tamaño, y componentes con sus variantes y estados.
+- **Investigación.** Benchmarking, user personas, recorridos y prototipo navegable.
+- **Usabilidad.** Heurísticas de Nielsen y leyes de Hick y Fitts: una acción principal por pantalla, pocas opciones y botones al alcance del pulgar.
+- **Accesibilidad.** WCAG 2.2: contraste, teclado, foco visible, zoom al 200 %, estados que no dependen del color y revisión con axe-core.
+- **Pruebas con usuarios.** Las 14 personas que probaron el prototipo en Maze completaron la tarea. La encuesta SUS, con 11 respuestas válidas, dio 81.6 de 100.
+- **En código.** Componentes reutilizables en Flutter, Angular y JavaScript, temas de color, diseño responsivo, estados de carga sin brincos y tablas que solo arman lo que se ve.
+
+### Gestalt aplicada
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/gestalt-dark-movil.svg">
+  <source media="(max-width: 600px)" srcset="assets/gestalt-light-movil.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gestalt-dark.svg">
+  <img src="assets/gestalt-light.svg" width="100%" alt="Cinco principios de la Gestalt: proximidad, similitud, cierre, continuidad, y figura y fondo.">
+</picture>
+
+La proximidad agrupa los datos de una tarjeta, la similitud dice qué lugares están ocupados, el cierre deja ver el hueco en la alineación, la continuidad guía los pasos y el contraste entre figura y fondo destaca el botón principal.
 
 ## Cómo trabajo con IA
 
@@ -90,7 +117,7 @@ Certificados de Let's Encrypt que se renuevan solos, reglas OWASP CRS y contened
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/herramientas-dark-movil.svg">
   <source media="(max-width: 600px)" srcset="assets/herramientas-light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/herramientas-dark.svg">
-  <img src="assets/herramientas-light.svg" width="100%" alt="Python, Django, FastAPI, Celery, Laravel, PHP, Flutter, Dart, Swift, JavaScript, Node.js, Angular, PostgreSQL, Redis, MySQL, SQLite, Claude Code, Codex, OpenCode, Gemini, Antigravity, herdr, MCP, OpenSpec, Engram, Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS.">
+  <img src="assets/herramientas-light.svg" width="100%" alt="Python, Django, FastAPI, Celery, Laravel, PHP, Flutter, Dart, Swift, JavaScript, Node.js, Angular, TypeScript, HTML, CSS, Figma, Maze, axe-core, WCAG 2.2, PostgreSQL, Redis, MySQL, SQLite, Claude Code, Codex, OpenCode, Gemini, Antigravity, herdr, MCP, OpenSpec, Engram, Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS.">
 </picture>
 
 ## Contacto
