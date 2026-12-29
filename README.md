@@ -18,15 +18,6 @@ Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gent
 - **Infraestructura.** CI/CD, Docker, Nginx y servidores Linux y Windows, con respaldos y verificación en cada despliegue.
 - **Sitios web.** Portales empresariales y catálogos digitales, con mejoras de rendimiento, SEO y experiencia de usuario.
 
-## Trayectoria
-
-| Periodo | Puesto |
-|---|---|
-| 2026 a la fecha | **Ingeniero de software full stack**, soluciones industriales y empresariales |
-| 2024 a 2026 | **Desarrollador full stack**, Cosmobius |
-| 2025 a 2026 | **Docente de Cultura Digital y Artes**, CETAC 19 |
-| 2024 a 2025 | **Desarrollador web y móvil**, Quimaira |
-
 Ingeniero en Software y Sistemas Computacionales. AWS Certified Cloud Practitioner.
 
 ## Frontend y UI/UX
@@ -40,10 +31,21 @@ Diseño antes de programar: investigo a quién le sirve, armo el design system y
 
 - **Design system.** Atomic Design en Figma, con 85 variables de color, espacio y tamaño, y componentes con sus variantes y estados.
 - **Investigación.** Benchmarking, user personas, recorridos y prototipo navegable.
-- **Usabilidad.** Heurísticas de Nielsen y leyes de Hick y Fitts: una acción principal por pantalla, pocas opciones y botones al alcance del pulgar.
+- **Usabilidad.** Leyes de Hick y Fitts: una acción principal por pantalla, pocas opciones y botones al alcance del pulgar.
 - **Accesibilidad.** WCAG 2.2: contraste, teclado, foco visible, zoom al 200 %, estados que no dependen del color y revisión con axe-core.
 - **Pruebas con usuarios.** Las 14 personas que probaron el prototipo en Maze completaron la tarea. La encuesta SUS, con 11 respuestas válidas, dio 81.6 de 100.
 - **En código.** Componentes reutilizables en Flutter, Angular y JavaScript, temas de color, diseño responsivo, estados de carga sin brincos y tablas que solo arman lo que se ve.
+
+### Las 10 heurísticas de Nielsen
+
+Cada principio con un ejemplo de un proyecto donde lo apliqué:
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/nielsen-dark-movil.svg">
+  <source media="(max-width: 600px)" srcset="assets/nielsen-light-movil.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nielsen-dark.svg">
+  <img src="assets/nielsen-light.svg" width="100%" alt="1. Visibilidad del estado, Kiosco: Pregunta «¿Sigues ahí?» y muestra la cuenta regresiva antes de cerrar la sesión. 2. Relación con el mundo real, Falta Uno: Habla como en la cancha: portero, base, «Falta 1», hora límite. 3. Control y libertad, Controlate: Un aviso permite deshacer la última acción si te equivocaste. 4. Consistencia y estándares, Capital Humano: Listas, fichas y formularios usan los mismos componentes en todos los módulos. 5. Prevención de errores, Controlate: Simula una compra y ves cómo quedarías antes de hacerla. 6. Reconocer antes que recordar, Capital Humano: Los íconos llevan texto y las migas de pan dicen dónde estás. 7. Flexibilidad y eficiencia, Falta Uno: El enlace abre directo el partido y apartas sin crear una cuenta. 8. Diseño estético y minimalista, Falta Uno: Una sola acción principal por pantalla, con el precio a la vista. 9. Ayuda para corregir errores, Capital Humano: Cada campo dice qué está mal y cómo corregirlo, con ícono y texto. 10. Ayuda y documentación, Falta Uno: Una página explica pagos, devoluciones, cancelaciones y acceso a la cancha.">
+</picture>
 
 ### Gestalt aplicada
 
@@ -54,18 +56,7 @@ Diseño antes de programar: investigo a quién le sirve, armo el design system y
   <img src="assets/gestalt-light.svg" width="100%" alt="Cinco principios de la Gestalt: proximidad, similitud, cierre, continuidad, y figura y fondo.">
 </picture>
 
-La proximidad agrupa los datos de una tarjeta, la similitud dice qué lugares están ocupados, el cierre deja ver el hueco en la alineación, la continuidad guía los pasos y el contraste entre figura y fondo destaca el botón principal.
-
-## Cómo trabajo con IA
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/agentes-dark-movil.svg">
-  <source media="(max-width: 600px)" srcset="assets/agentes-light-movil.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agentes-dark.svg">
-  <img src="assets/agentes-light.svg" width="100%" alt="Un orquestador planea y reparte el trabajo entre agentes de backend, frontend y pruebas; otro agente revisa y yo apruebo cada publicación.">
-</picture>
-
-Coordino varios agentes a la vez, cada uno con su rol y sus límites. Uso Claude Code, Codex, OpenCode y Antigravity sobre herdr, con especificaciones en OpenSpec, memoria compartida en Engram y herramientas conectadas por MCP. Nadie revisa su propio código, y nada se publica sin mi aprobación.
+En Falta Uno, la proximidad agrupa los datos de una tarjeta, la similitud dice qué lugares están ocupados, el cierre deja ver el hueco en la alineación, la continuidad guía los pasos y el contraste entre figura y fondo destaca el botón principal.
 
 ## Cómo publico
 
