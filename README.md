@@ -39,15 +39,12 @@ Proyecto de la maestría: aplicación web instalable con Node.js y SQLite, sin f
 
 Proyecto de la maestría sobre infraestructura: una tienda en Angular que se publica sola en un VPS con cada cambio, detrás de un firewall que bloquea inyecciones SQL y XSS.
 
-```mermaid
-flowchart LR
-  A[Push a GitLab] --> B[Imagen con BuildKit]
-  B --> C[Container Registry]
-  C --> D[Despliegue por SSH]
-  D --> E[Tienda en Docker]
-  U[Visitante] -->|HTTPS| W[Nginx y ModSecurity]
-  W --> E
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tienda-dark-movil.svg">
+  <source media="(max-width: 600px)" srcset="assets/tienda-light-movil.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tienda-dark.svg">
+  <img src="assets/tienda-light.svg" width="100%" alt="Un push a GitLab construye la imagen con BuildKit, la guarda en el registro y la despliega por SSH. El visitante entra por HTTPS y pasa por Nginx y ModSecurity antes de llegar a la tienda.">
+</picture>
 
 Certificados de Let's Encrypt que se renuevan solos, reglas OWASP CRS y contenedores que se pueden escalar.
 
