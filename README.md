@@ -2,17 +2,43 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portada-dark-movil.svg">
   <source media="(max-width: 600px)" srcset="assets/portada-light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portada-dark.svg">
-  <img src="assets/portada-light.svg" width="100%" alt="Juan Pablo González, ingeniero de software full stack. Python, Django y Flutter.">
+  <img src="assets/portada-light.svg" width="100%" alt="Juan Pablo González, ingeniero de software full stack. Sistemas industriales y empresariales, agentes de IA, web y móvil, integraciones, servidores y robótica.">
 </picture>
 
 Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gente usa todos los días. Trabajo en León, Guanajuato, y estudio la Maestría en Tecnologías Web y Móvil.
 
-## En qué trabajo
+## Lo que he hecho
 
-- **Plataforma de Capital Humano.** Desarrollo en equipo con Django REST Framework, PostgreSQL, Redis, Celery y Flutter Web: reclutamiento, expedientes digitales y autorizaciones.
-- **Integraciones.** Sincronización con relojes checadores por API REST, con cola de envíos, verificación y registro de cada cambio.
-- **Conciliación de datos.** Cruce de archivos de Excel que encuentra las diferencias y deja que una persona decida.
-- **IA aplicada.** [Prototipo](https://github.com/Pavloh-sudo/fastapi-gemini-capital-humano-demo) con FastAPI y Gemini que interpreta solicitudes en lenguaje natural con salida estructurada. El modelo entiende el mensaje; las reglas y los saldos los decide el código.
+- **Sistemas industriales y agrícolas.** Mapeo geoespacial, visualización interactiva de terrenos y análisis de superficie, elevación y pendientes.
+- **Robótica.** Configuración y puesta en marcha de robots Dobot, humanoide y hexápodo, con centros de control en Python, simulador, seguimiento de personas y recorridos con LiDAR.
+- **Sistemas empresariales.** Plataforma de Capital Humano desarrollada en equipo: reclutamiento, expedientes digitales, asistencia y autorizaciones, con Django, PostgreSQL, Redis, Celery y Flutter Web.
+- **Integraciones y datos.** Sincronización con relojes checadores por API REST y conciliación de archivos de Excel que detecta diferencias y deja que una persona decida.
+- **Kioscos y apps multiplataforma.** Registro de información en pantallas táctiles, reportes en Excel y datos reunidos de varias sedes.
+- **IA aplicada.** [Prototipo con FastAPI y Gemini](https://github.com/Pavloh-sudo/fastapi-gemini-capital-humano-demo) que interpreta solicitudes en lenguaje natural. El modelo entiende el mensaje; las reglas las decide el código.
+- **Infraestructura.** CI/CD, Docker, Nginx y servidores Linux y Windows, con respaldos y verificación en cada despliegue.
+- **Sitios web.** Portales empresariales y catálogos digitales, con mejoras de rendimiento, SEO y experiencia de usuario.
+
+## Trayectoria
+
+| Periodo | Puesto |
+|---|---|
+| 2026 a la fecha | **Ingeniero de software full stack**, soluciones industriales y empresariales |
+| 2024 a 2026 | **Desarrollador full stack**, Cosmobius |
+| 2025 a 2026 | **Docente de Cultura Digital y Artes**, CETAC 19 |
+| 2024 a 2025 | **Desarrollador web y móvil**, Quimaira |
+
+Ingeniero en Software y Sistemas Computacionales. AWS Certified Cloud Practitioner.
+
+## Cómo trabajo con IA
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/agentes-dark-movil.svg">
+  <source media="(max-width: 600px)" srcset="assets/agentes-light-movil.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agentes-dark.svg">
+  <img src="assets/agentes-light.svg" width="100%" alt="Un orquestador planea y reparte el trabajo entre agentes de backend, frontend y pruebas; otro agente revisa y yo apruebo cada publicación.">
+</picture>
+
+Coordino varios agentes a la vez, cada uno con su rol y sus límites. Uso Claude Code, Codex, OpenCode y Antigravity sobre herdr, con especificaciones en OpenSpec, memoria compartida en Engram y herramientas conectadas por MCP. Nadie revisa su propio código, y nada se publica sin mi aprobación.
 
 ## Cómo publico
 
@@ -52,16 +78,20 @@ Certificados de Let's Encrypt que se renuevan solos, reglas OWASP CRS y contened
 
 [App de finanzas personales para iPhone](https://github.com/Pavloh-sudo/Controlate), hecha con Swift 6 y SwiftData. Te dice cuánto puedes gastar hoy, te avisa antes de cada cobro y simula una compra antes de hacerla.
 
+### Proyectos anteriores
+
+- **FashionFinder.** App en Flutter para encontrar tiendas de moda y sus sucursales en el mapa. Hecha en equipo.
+- **[Registro de casos](https://github.com/Pavlitoh/App-Mono-GeoS).** API con TypeScript, Express y MongoDB que guarda casos con su ubicación y los avisa por correo.
+- **[Punto de venta](https://github.com/Pavlitoh/PuntoVenta).** App de escritorio para Mac en Swift, con productos, compras, ventas y usuarios.
+
 ## Herramientas
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/herramientas-dark-movil.svg">
   <source media="(max-width: 600px)" srcset="assets/herramientas-light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/herramientas-dark.svg">
-  <img src="assets/herramientas-light.svg" width="100%" alt="Python, Django, FastAPI, Celery, Laravel, PHP, Flutter, Dart, Swift, JavaScript, Node.js, Angular, PostgreSQL, Redis, MySQL, Gemini, Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS.">
+  <img src="assets/herramientas-light.svg" width="100%" alt="Python, Django, FastAPI, Celery, Laravel, PHP, Flutter, Dart, Swift, JavaScript, Node.js, Angular, PostgreSQL, Redis, MySQL, SQLite, Claude Code, Codex, OpenCode, Gemini, Antigravity, herdr, MCP, OpenSpec, Engram, Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS.">
 </picture>
-
-AWS Certified Cloud Practitioner.
 
 ## Contacto
 
