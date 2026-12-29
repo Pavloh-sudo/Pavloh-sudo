@@ -33,11 +33,11 @@ Para cuando ya hay cancha y falta gente. Publicas el partido, compartes el enlac
 
 <img src="assets/falta-uno.webp" width="100%" alt="Tres pantallas de Falta Uno: la portada, un partido de básquet al que le faltan 2 de 10 jugadores y la alineación con los lugares libres.">
 
-Proyecto de la maestría: aplicación web instalable con Node.js y SQLite, sin frameworks. Incluye básquet en silla de ruedas y datos de acceso de cada cancha, y está diseñada para cumplir WCAG 2.2 AA. El pago es simulado.
+Aplicación web instalable con Node.js y SQLite, sin frameworks. Incluye básquet en silla de ruedas y datos de acceso de cada cancha, y está diseñada para cumplir WCAG 2.2 AA. El pago es simulado.
 
 ### Tienda en línea con despliegue automático
 
-Proyecto de la maestría sobre infraestructura: una tienda en Angular que se publica sola en un VPS con cada cambio, detrás de un firewall que bloquea inyecciones SQL y XSS.
+Una tienda en Angular que se publica sola en un VPS con cada cambio, detrás de un firewall que bloquea inyecciones SQL y XSS.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tienda-dark-movil.svg">
