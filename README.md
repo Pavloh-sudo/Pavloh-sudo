@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portada-dark-movil.svg">
   <source media="(max-width: 600px)" srcset="assets/portada-light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portada-dark.svg">
-  <img src="assets/portada-light.svg" width="100%" alt="Juan Pablo González, ingeniero de software full stack. Sistemas industriales y empresariales, agentes de IA, web y móvil, UI/UX, integraciones, servidores y robótica.">
+  <img src="assets/portada-light.svg" width="100%" alt="Pablo González, ingeniero de software full stack. Sistemas industriales y empresariales, agentes de IA, web y móvil, UI/UX, integraciones, servidores y robótica.">
 </picture>
 
 Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gente usa todos los días. Trabajo en León, Guanajuato, y estudio la Maestría en Tecnologías Web y Móvil.
