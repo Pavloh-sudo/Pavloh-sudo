@@ -5,7 +5,7 @@
   <img src="assets/portada-light.svg" width="100%" alt="Juan Pablo González, ingeniero de software full stack. Python, Django y Flutter.">
 </picture>
 
-Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gente usa todos los días. Trabajo en León, Guanajuato, y estudio la Maestría en Tecnologías Web y Móvil en La Salle Bajío.
+Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gente usa todos los días. Trabajo en León, Guanajuato, y estudio la Maestría en Tecnologías Web y Móvil.
 
 ## En qué trabajo
 
