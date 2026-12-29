@@ -25,9 +25,35 @@ Convierto procesos que viven en hojas de Excel y papeles en sistemas que la gent
 
 Con GitHub Actions, GitLab CI y Docker, en servidores Linux y Windows Server.
 
-## Proyecto personal
+## Proyectos
 
-**[Controlate](https://github.com/Pavloh-sudo/Controlate)** es una app de finanzas personales para iPhone, hecha con Swift 6 y SwiftData. Te dice cuánto puedes gastar hoy, te avisa antes de cada cobro y simula una compra antes de hacerla.
+### Falta Uno
+
+Para cuando ya hay cancha y falta gente. Publicas el partido, compartes el enlace en el grupo y cada quien aparta su posición. Si a la hora límite no se llena, se devuelve todo.
+
+<img src="assets/falta-uno.webp" width="100%" alt="Tres pantallas de Falta Uno: la portada, un partido de básquet al que le faltan 2 de 10 jugadores y la alineación con los lugares libres.">
+
+Proyecto de la maestría: aplicación web instalable con Node.js y SQLite, sin frameworks. Incluye básquet en silla de ruedas y datos de acceso de cada cancha, y está diseñada para cumplir WCAG 2.2 AA. El pago es simulado.
+
+### Tienda en línea con despliegue automático
+
+Proyecto de la maestría sobre infraestructura: una tienda en Angular que se publica sola en un VPS con cada cambio, detrás de un firewall que bloquea inyecciones SQL y XSS.
+
+```mermaid
+flowchart LR
+  A[Push a GitLab] --> B[Imagen con BuildKit]
+  B --> C[Container Registry]
+  C --> D[Despliegue por SSH]
+  D --> E[Tienda en Docker]
+  U[Visitante] -->|HTTPS| W[Nginx y ModSecurity]
+  W --> E
+```
+
+Certificados de Let's Encrypt que se renuevan solos, reglas OWASP CRS y contenedores que se pueden escalar.
+
+### Controlate
+
+[App de finanzas personales para iPhone](https://github.com/Pavloh-sudo/Controlate), hecha con Swift 6 y SwiftData. Te dice cuánto puedes gastar hoy, te avisa antes de cada cobro y simula una compra antes de hacerla.
 
 ## Herramientas
 
@@ -35,7 +61,7 @@ Con GitHub Actions, GitLab CI y Docker, en servidores Linux y Windows Server.
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/herramientas-dark-movil.svg">
   <source media="(max-width: 600px)" srcset="assets/herramientas-light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/herramientas-dark.svg">
-  <img src="assets/herramientas-light.svg" width="100%" alt="Python, Django, FastAPI, Celery, Laravel, PHP, Flutter, Dart, Swift, JavaScript, PostgreSQL, Redis, MySQL, Gemini, Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS.">
+  <img src="assets/herramientas-light.svg" width="100%" alt="Python, Django, FastAPI, Celery, Laravel, PHP, Flutter, Dart, Swift, JavaScript, Node.js, Angular, PostgreSQL, Redis, MySQL, Gemini, Docker, Nginx, GitHub Actions, GitLab CI, Linux, AWS.">
 </picture>
 
 AWS Certified Cloud Practitioner.
