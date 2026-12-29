@@ -84,9 +84,9 @@ Con GitHub Actions, GitLab CI y Docker, en servidores Linux y Windows Server.
 
 Para cuando ya hay cancha y falta gente. Publicas el partido, compartes el enlace en el grupo y cada quien aparta su posición. Si a la hora límite no se llena, se devuelve todo.
 
-<img src="assets/falta-uno.webp" width="100%" alt="Tres pantallas de Falta Uno: la portada, un partido de básquet al que le faltan 2 de 10 jugadores y la alineación con los lugares libres.">
+<img src="assets/falta-uno.webp" width="100%" alt="Tres pantallas de Falta Uno: la portada, un partido de fútbol 7 al que le faltan 2 de 14 jugadores y la alineación con los lugares libres en la cancha.">
 
-Aplicación web instalable con Node.js y SQLite, sin frameworks. Incluye básquet en silla de ruedas y datos de acceso de cada cancha, y está diseñada para cumplir WCAG 2.2 AA. El pago es simulado.
+Aplicación web instalable con Node.js y SQLite, sin frameworks. Incluye básquet en silla de ruedas y datos de acceso de cada cancha, y está diseñada para cumplir WCAG 2.2 AA. El pago es simulado. [Ver el código](https://github.com/Pavloh-sudo/falta-uno).
 
 ### Tienda en línea con despliegue automático
 
@@ -107,7 +107,7 @@ Certificados de Let's Encrypt que se renuevan solos, reglas OWASP CRS y contened
 
 ### Proyectos anteriores
 
-- **FashionFinder.** App en Flutter para encontrar tiendas de moda y sus sucursales en el mapa. Hecha en equipo.
+- **[FashionFinder](https://github.com/Pavlitoh/FashionFinder).** App en Flutter para encontrar tiendas de moda y sus sucursales en el mapa. Hecha en equipo.
 - **[Registro de casos](https://github.com/Pavlitoh/App-Mono-GeoS).** API con TypeScript, Express y MongoDB que guarda casos con su ubicación y los avisa por correo.
 - **[Punto de venta](https://github.com/Pavlitoh/PuntoVenta).** App de escritorio para Mac en Swift, con productos, compras, ventas y usuarios.
 
